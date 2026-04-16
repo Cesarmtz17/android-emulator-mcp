@@ -1,0 +1,16 @@
+{
+  "name": "android-emulator-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server to control Android Emulator via adb. Let Claude see and interact with real Android apps.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "android", "emulator", "adb", "testing"],
+  "author": "Cesarmtz17",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
